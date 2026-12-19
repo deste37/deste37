@@ -12,7 +12,7 @@
 ## 🚀 Chi Sono 
 Sono uno studente di **Economia e Management presso l'Università di Salerno** e un **Business Data Analyst in formazione** attraverso il corso IFTS presso MCG Consulting. Ho conseguito la certificazione **Google AI Professional Certificate**, mosso dal desiderio di unire l'intelligenza artificiale, le reti neurali e la modellazione quantitativa all'analisi dei dati per supportare decisioni di business strategiche e complesse.
 
-Il mio percorso analitico spazia dal **Machine Learning & Explainable AI (R)** al **clustering non supervisionato sul rischio creditizio**, dall'**inferenza statistica ed ed esperimenti controllati (Python)**, fino a una specializzazione verticale nella **Match Analysis & Football Analytics** tramite dati spaziali di evento, **simulazioni stocastiche Monte Carlo** e sviluppo di **Web App interattive**.
+Il mio percorso analitico spazia dal **Machine Learning & Explainable AI (R)** al **clustering non supervisionato sul rischio creditizio**, dall'**inferenza statistica ed esperimenti controllati (Python)**, fino all'**Agentic AI per la diagnostica automatizzata delle metriche** e a una specializzazione verticale nella **Match Analysis & Football Analytics** tramite dati spaziali di evento, **simulazioni stocastiche Monte Carlo** e sviluppo di **Web App interattive**.
 
 Sto costruendo questo spazio su GitHub per condividere il mio percorso di apprendimento, i miei progetti accademici e personali, e i tool che sperimento giorno dopo giorno.
 
@@ -20,6 +20,11 @@ Sto costruendo questo spazio su GitHub per condividere il mio percorso di appren
 
 ## 📌 Progetti in Evidenza (Featured Projects)
 
+- 🤖 **Metric Diagnostics AI Agent (Agentic AI & Business Analytics):** Agente AI locale costruito con **Codex CLI** e skill personalizzata (`SKILL.md`) per diagnosticare automaticamente variazioni e anomalie nelle metriche di business in modo riproducibile:
+  - *Data Quality Guardrail:* Ispezione automatica di schema, granularità, valori mancanti, record duplicati e completezza dei periodi prima di eseguire qualsiasi calcolo diagnostico.
+  - *Decomposizione Driver & Riconciliazione:* Analisi YoY/MoM con scomposizione additiva per cliente, segmento e categoria prodotto, calcolo dei contributi assoluti e percentuali, separazione tra *mix shift* ed effetto interno e verifica del residuo.
+  - *Reporting Riproducibile:* Generazione automatica di report in Markdown (`reports/`) che distinguono evidenze verificate dai dati, ipotesi plausibili, punti aperti, limiti dell'analisi e codice Python/Pandas utilizzato.
+  - *Caso di test:* Validato su dataset vendite simulato (`vendite_test.csv`, nov 2025 vs nov 2026) con rilevamento automatico della riga duplicata e del valore mancante e diagnosi riconciliata del calo di fatturato (-€17.700, -25,1%).
 - 🚀 **[Venture Capital Startup Screening: Decision Tree vs ANN & XAI (R)](https://github.com/deste37/vc-startup-success-ann-xai):** Pipeline analitica end-to-end per lo screening precoce di startup e PMI ad alto potenziale (M&A / IPO):
   - *Data Simulation & NLP:* Generazione di dati economico-finanziari/Unit Economics e Text Mining (`tidytext`) dell'Executive Summary dei Pitch Deck per l'estrazione di segnali di trazione e rischio.
   - *Modellazione Comparativa:* Benchmarking tra **Decision Tree (`rpart`)** e **Artificial Neural Network (`nnet`)** ad un hidden layer, con preprocessing esente da data leakage e valutazione tramite curve ROC-AUC.
@@ -65,6 +70,13 @@ Sto costruendo questo spazio su GitHub per condividere il mio percorso di appren
   <img src="https://img.shields.io/badge/PCA-Riduzione%20Dimensionalit%C3%A0-informational?style=flat" alt="PCA">
 </p>
 
+#### Agentic AI & Analytics Automation
+<p>
+  <img src="https://img.shields.io/badge/Agentic%20AI-Workflow%20Design-orange?style=flat" alt="Agentic AI Workflow Design">
+  <img src="https://img.shields.io/badge/Codex%20CLI-Custom%20Skills-black?style=flat" alt="Codex CLI Custom Skills">
+  <img src="https://img.shields.io/badge/Data%20Quality-Automated%20Checks-blue?style=flat" alt="Data Quality Automated Checks">
+</p>
+
 #### Match Analysis & Football Analytics Skills
 <p>
   <img src="https://img.shields.io/badge/StatsBomb%20Data-Avanzato-red?style=flat" alt="StatsBomb Data">
@@ -94,4 +106,3 @@ Sto costruendo questo spazio su GitHub per condividere il mio percorso di appren
   <img src="https://img.shields.io/badge/Orange%20Data%20Mining-Avanzato-F15A24?style=flat&logo=orange&logoColor=white" alt="Orange Data Mining Avanzato">
   <img src="https://img.shields.io/badge/Power%20BI-Base-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI Base">
 </p>
-
