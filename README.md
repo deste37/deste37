@@ -20,7 +20,7 @@ Sto costruendo questo spazio su GitHub per condividere il mio percorso di appren
 
 ## 📌 Progetti in Evidenza (Featured Projects)
 
-- 🤖 **Metric Diagnostics AI Agent (Agentic AI & Business Analytics):** Agente AI locale costruito con **Codex CLI** e skill personalizzata (`SKILL.md`) per diagnosticare automaticamente variazioni e anomalie nelle metriche di business in modo riproducibile:
+- 🤖 **[Metric Diagnostics AI Agent (Agentic AI & Business Analytics)](https://github.com/deste37/metric-diagnostics-agent):** Agente AI locale costruito con **Codex CLI** e skill personalizzata (`SKILL.md`) per diagnosticare automaticamente variazioni e anomalie nelle metriche di business in modo riproducibile:
   - *Data Quality Guardrail:* Ispezione automatica di schema, granularità, valori mancanti, record duplicati e completezza dei periodi prima di eseguire qualsiasi calcolo diagnostico.
   - *Decomposizione Driver & Riconciliazione:* Analisi YoY/MoM con scomposizione additiva per cliente, segmento e categoria prodotto, calcolo dei contributi assoluti e percentuali, separazione tra *mix shift* ed effetto interno e verifica del residuo.
   - *Reporting Riproducibile:* Generazione automatica di report in Markdown (`reports/`) che distinguono evidenze verificate dai dati, ipotesi plausibili, punti aperti, limiti dell'analisi e codice Python/Pandas utilizzato.
