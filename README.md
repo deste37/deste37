@@ -12,7 +12,7 @@
 ## 🚀 Chi Sono 
 Sono uno studente di **Economia e Management presso l'Università di Salerno** e un **Business Data Analyst in formazione** attraverso il corso IFTS presso MCG Consulting. Ho conseguito la certificazione **Google AI Professional Certificate**, mosso dal desiderio di unire l'intelligenza artificiale, le reti neurali e la modellazione quantitativa all'analisi dei dati per supportare decisioni di business strategiche e complesse.
 
-Il mio percorso analitico spazia dal **Machine Learning & Explainable AI (R)** al **clustering non supervisionato sul rischio creditizio**, dall'**inferenza statistica ed esperimenti controllati (Python)**, fino all'**Agentic AI per la diagnostica automatizzata delle metriche** e a una specializzazione verticale nella **Match Analysis & Football Analytics** tramite dati spaziali di evento, **simulazioni stocastiche Monte Carlo** e sviluppo di **Web App interattive**.
+Il mio percorso analitico spazia dal **Machine Learning & Explainable AI (R)** al **clustering non supervisionato sul rischio creditizio**, dall'**inferenza statistica ed esperimenti controllati (Python)**, fino all'**Agentic AI per l'audit di qualità dati e la diagnostica automatizzata delle metriche** e a una specializzazione verticale nella **Match Analysis & Football Analytics** tramite dati spaziali di evento, **simulazioni stocastiche Monte Carlo** e sviluppo di **Web App interattive**.
 
 Sto costruendo questo spazio su GitHub per condividere il mio percorso di apprendimento, i miei progetti accademici e personali, e i tool che sperimento giorno dopo giorno.
 
@@ -20,11 +20,11 @@ Sto costruendo questo spazio su GitHub per condividere il mio percorso di appren
 
 ## 📌 Progetti in Evidenza (Featured Projects)
 
-- 🤖 **[Metric Diagnostics AI Agent (Agentic AI & Business Analytics)](https://github.com/deste37/metric-diagnostics-agent):** Agente AI locale costruito con **Codex CLI** e skill personalizzata (`SKILL.md`) per diagnosticare automaticamente variazioni e anomalie nelle metriche di business in modo riproducibile:
-  - *Data Quality Guardrail:* Ispezione automatica di schema, granularità, valori mancanti, record duplicati e completezza dei periodi prima di eseguire qualsiasi calcolo diagnostico.
-  - *Decomposizione Driver & Riconciliazione:* Analisi YoY/MoM con scomposizione additiva per cliente, segmento e categoria prodotto, calcolo dei contributi assoluti e percentuali, separazione tra *mix shift* ed effetto interno e verifica del residuo.
-  - *Reporting Riproducibile:* Generazione automatica di report in Markdown (`reports/`) che distinguono evidenze verificate dai dati, ipotesi plausibili, punti aperti, limiti dell'analisi e codice Python/Pandas utilizzato.
-  - *Caso di test:* Validato su dataset vendite simulato (`vendite_test.csv`, nov 2025 vs nov 2026) con rilevamento automatico della riga duplicata e del valore mancante e diagnosi riconciliata del calo di fatturato (-€17.700, -25,1%).
+- 🤖 **[Metric Diagnostics & Data Quality AI Agents (Agentic AI & Business Analytics)](https://github.com/deste37/metric-diagnostics-agent):** Suite di due agenti AI locali costruiti con **Codex CLI** e skill personalizzate (`SKILL.md`) per certificare l'affidabilità dei dati e diagnosticare le variazioni delle metriche di business in modo riproducibile:
+  - *Data Quality Audit (`analyze-data-quality`):* Ispezione in 8 step di schema, grana, nulli, duplicati esatti, coerenza aritmetica, *freshness* e rischi analitici con assegnazione di severità e raccomandazioni di test automatici.
+  - *Root-Cause Diagnostics (`metric-diagnostics`):* Analisi YoY/MoM con scomposizione additiva per cliente, segmento e categoria prodotto, contributi assoluti/percentuali, separazione tra *mix shift* ed effetto interno e verifica del residuo.
+  - *Reporting Riproducibile:* Generazione automatica di report in Markdown (`reports/`) completi di codice Python/Pandas eseguito, evidenze verificate, ipotesi plausibili e domande aperte.
+  - *Caso di test:* Validati su dataset vendite simulato (`vendite_test.csv`, nov 2025 vs nov 2026) con rilevamento automatico del duplicato `order_id=2008` (sovrastima di 4.800 sul dato grezzo) e del prezzo mancante su `order_id=2009`, e diagnosi riconciliata del calo di fatturato (−€17.700, −25,1%).
 - 🚀 **[Venture Capital Startup Screening: Decision Tree vs ANN & XAI (R)](https://github.com/deste37/vc-startup-success-ann-xai):** Pipeline analitica end-to-end per lo screening precoce di startup e PMI ad alto potenziale (M&A / IPO):
   - *Data Simulation & NLP:* Generazione di dati economico-finanziari/Unit Economics e Text Mining (`tidytext`) dell'Executive Summary dei Pitch Deck per l'estrazione di segnali di trazione e rischio.
   - *Modellazione Comparativa:* Benchmarking tra **Decision Tree (`rpart`)** e **Artificial Neural Network (`nnet`)** ad un hidden layer, con preprocessing esente da data leakage e valutazione tramite curve ROC-AUC.
