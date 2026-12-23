@@ -12,7 +12,7 @@
 ## 🚀 Chi Sono 
 Sono uno studente di **Economia e Management presso l'Università di Salerno** e un **Business Data Analyst in formazione** attraverso il corso IFTS presso MCG Consulting. Ho conseguito la certificazione **Google AI Professional Certificate**, mosso dal desiderio di unire l'intelligenza artificiale, le reti neurali e la modellazione quantitativa all'analisi dei dati per supportare decisioni di business strategiche e complesse.
 
-Il mio percorso analitico spazia dal **Machine Learning & Explainable AI (R)** al **clustering non supervisionato sul rischio creditizio**, dall'**inferenza statistica ed esperimenti controllati (Python)**, fino alle **pipeline di streaming analytics e alerting in tempo reale (Python, SQLite, Streamlit & Plotly)**, all'**Agentic AI per l'audit di qualità dati e la diagnostica automatizzata delle metriche** e a una specializzazione verticale nella **Match Analysis & Football Analytics** tramite dati spaziali di evento, **simulazioni stocastiche Monte Carlo** e sviluppo di **Web App interattive**.
+Il mio percorso analitico spazia dal **Machine Learning & Explainable AI (R)** al **clustering non supervisionato sul rischio creditizio e sul player profiling in Serie A**, dall'**inferenza statistica ed esperimenti controllati (Python)**, fino alle **pipeline di streaming analytics e alerting in tempo reale (Python, SQLite, Streamlit & Plotly)**, all'**Agentic AI per l'audit di qualità dati e la diagnostica automatizzata delle metriche** e a una specializzazione verticale nella **Match Analysis & Football Analytics** tramite dati spaziali di evento, **simulazioni stocastiche Monte Carlo** e sviluppo di **Web App interattive**.
 
 Sto costruendo questo spazio su GitHub per condividere il mio percorso di apprendimento, i miei progetti accademici e personali, e i tool che sperimento giorno dopo giorno.
 
@@ -37,6 +37,9 @@ Sto costruendo questo spazio su GitHub per condividere il mio percorso di appren
   - *Modulo 1 (World Cup 2022 Final):* Spatial analytics con $xG$ Shot Maps, Passing Networks sui titolari e mappe di densità difensiva (KDE).
   - *Modulo 2 (Euro 2024 Final):* Simulazione stocastica Monte Carlo (100.000 iterazioni vettorizzate) shot-by-shot, matrice di probabilità dei risultati esatti e stima degli Expected Points ($xPTS$).
   - 🎰 **[Monte Carlo Euro 2024 Web App (Streamlit)](https://montecarlosimulationeuro2024.streamlit.app/):** Web Application interattiva a tema *Monte Carlo Casino* per la simulazione 1X2 in tempo reale e Sandbox *"What If..."* per la modifica dinamica delle occasioni da gol.
+- 🏃 **[Serie A 2025/26 — K-Means Player Profiling & Tactical Clustering (Python)](https://github.com/deste37/serie-a-kmeans-player-profiling):** Analisi di clustering non supervisionato (`K-Means`) e riduzione dimensionale (`PCA`) sui giocatori di movimento più impiegati della Serie A 2025/26 (soglia minima 900 minuti, portieri esclusi), sviluppata con `scikit-learn`, `pandas` e `seaborn`:
+  - *Superamento dei Ruoli Nominali:* Classificazione basata sul contributo reale espresso per 90 minuti su 5 metriche normalizzate (`G-PK / 90'`, `Ast / 90'`, `CrdY / 90'`, `PKatt`, `Min / 90'`) tramite `StandardScaler` e `MinMaxScaler`.
+  - *Dimensionality Reduction & Identikit:* Proiezione in 2 componenti principali (`PCA 2D Scatter Plot`) per mappare visivamente le distanze tattiche e `Radar Chart` per confrontare le firme statistiche medie dei 4 cluster individuati (*Pilastri Titolari*, *Decisivi su Azione*, *Jolly & Agonismo* e *Specialisti & Rigoristi*).
 - 📊 **[Corporate Financial Health & Credit Risk Segmentation (R)](https://github.com/deste37/pmi-credit-risk-clustering):** Clustering non supervisionato (K-Means) e PCA su 10.000 PMI per individuare 4 profili economico-finanziari, con validazione ex-post della Probabilità di Default (PD) a 12 mesi per logiche di Early Warning.
 - 🧪 **[E-Commerce A/B Testing & Causal Inference (Python)](https://github.com/deste37/ecommerce-ab-testing-analysis):** Studio di causalità su oltre 290.000 sessioni utente con Power Analysis preliminare, verifica di Sample Ratio Mismatch (SRM) e Two-Proportion Z-Test per la valutazione del tasso di conversione.
 
@@ -45,6 +48,7 @@ Sto costruendo questo spazio su GitHub per condividere il mio percorso di appren
 ## ⚽ Match Analysis & Football Analytics
 
 - **Spatial Event Data & xG Modeling:** Estrazione, pulizia e visualizzazione di eventi di gioco con coordinate spaziali $(x, y)$ tramite le API aperte di StatsBomb.
+- **Player Profiling & Tactical Clustering:** Segmentazione non supervisionata (`K-Means` + `PCA`) su metriche per 90 minuti per identificare profili tattici reali oltre il ruolo nominale.
 - **Passing Networks & Struttura Tattica:** Mappatura dei flussi di trasmissione della palla, identificazione dei nodi di regia e asimmetrie di posizionamento medio prima delle sostituzioni.
 - **Modellazione Stocastica & Monte Carlo:** Simulazione probabilistica match shot-by-shot per disaccoppiare la prestazione strutturale dalla varianza dei gol e calcolare gli Expected Points ($xPTS$).
 - **Web App Development (Streamlit):** Sviluppo di dashboard analitiche e simulatori di scenario "What If" fruibili da browser con visualizzazione di heatmap di rischio e probabilità.
@@ -67,6 +71,7 @@ Sto costruendo questo spazio su GitHub per condividere il mio percorso di appren
 
 #### Machine Learning, Artificial Intelligence & XAI
 <p>
+  <img src="https://img.shields.io/badge/scikit--learn-Applicato-F7931E?style=flat&logo=scikit-learn&logoColor=white" alt="scikit-learn Applicato">
   <img src="https://img.shields.io/badge/Artificial%20Neural%20Networks%20(ANN)-Applicato-red?style=flat" alt="Artificial Neural Networks">
   <img src="https://img.shields.io/badge/Explainable%20AI%20(SHAP)-Applicato-orange?style=flat" alt="Explainable AI SHAP">
   <img src="https://img.shields.io/badge/Decision%20Trees%20(rpart)-Applicato-forestgreen?style=flat" alt="Decision Trees">
