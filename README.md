@@ -1,4 +1,4 @@
-## Ciao, sono Destinho👋
+## Ciao, sono Deste👋
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=480&lines=+Business+Data+Analyst;Match+%26+Football+Analyst;Studente+di+Economia;Google+AI+Certified" alt="Typing SVG" />
@@ -12,7 +12,7 @@
 ## 🚀 Chi Sono 
 Sono uno studente di **Economia e Management presso l'Università di Salerno** e un **Business Data Analyst in formazione** attraverso il corso IFTS presso MCG Consulting. Ho conseguito la certificazione **Google AI Professional Certificate**, mosso dal desiderio di unire l'intelligenza artificiale, le reti neurali e la modellazione quantitativa all'analisi dei dati per supportare decisioni di business strategiche e complesse.
 
-Il mio percorso analitico spazia dal **Machine Learning & Explainable AI (R)** al **clustering non supervisionato sul rischio creditizio**, dall'**inferenza statistica ed esperimenti controllati (Python)**, fino all'**Agentic AI per l'audit di qualità dati e la diagnostica automatizzata delle metriche** e a una specializzazione verticale nella **Match Analysis & Football Analytics** tramite dati spaziali di evento, **simulazioni stocastiche Monte Carlo** e sviluppo di **Web App interattive**.
+Il mio percorso analitico spazia dal **Machine Learning & Explainable AI (R)** al **clustering non supervisionato sul rischio creditizio**, dall'**inferenza statistica ed esperimenti controllati (Python)**, fino alle **pipeline di streaming analytics e alerting in tempo reale (Python, SQLite, Streamlit & Plotly)**, all'**Agentic AI per l'audit di qualità dati e la diagnostica automatizzata delle metriche** e a una specializzazione verticale nella **Match Analysis & Football Analytics** tramite dati spaziali di evento, **simulazioni stocastiche Monte Carlo** e sviluppo di **Web App interattive**.
 
 Sto costruendo questo spazio su GitHub per condividere il mio percorso di apprendimento, i miei progetti accademici e personali, e i tool che sperimento giorno dopo giorno.
 
@@ -20,6 +20,10 @@ Sto costruendo questo spazio su GitHub per condividere il mio percorso di appren
 
 ## 📌 Progetti in Evidenza (Featured Projects)
 
+- ⚡ **[E-Commerce Real-Time Analytics & Alerting Pipeline (Python, SQLite, Streamlit & Plotly)](https://github.com/deste37/ecommerce-realtime-analytics):** Pipeline end-to-end di monitoraggio e anomaly detection in tempo reale su flussi di eventi e-commerce:
+  - *Stream Producer (`producer.py`):* Simulatore di sessioni utente coerenti lungo il funnel (`page_view → add_to_cart → checkout_start → payment_success / payment_failed`) con iniezione casuale pesata di anomalie (frode, sottoscorta e abbandono al checkout).
+  - *Alerting Engine (`consumer.py`):* Consumer su finestre temporali scorrevoli con cooldown di 120 secondi e tre tipologie di alert automatici (`FRAUD_ALERT`, `LOW_STOCK_ALERT`, `CHECKOUT_DROP_ALERT`), con stima dell'impatto economico basata sul singolo ordine bloccato per le frodi.
+  - *Dashboard Interattiva (`dashboard.py`):* Web App in **Streamlit** e **Plotly** con storage **SQLite**, KPI dinamici su finestre temporali configurabili (*Tutto lo storico*, *Ultimi 5 min*, *Ultimi 2 min*), funnel di conversione, performance per canale UTM, monitoraggio stock e pulsanti demo in sidebar per simulare anomalie live.
 - 🤖 **[Metric Diagnostics & Data Quality AI Agents (Agentic AI & Business Analytics)](https://github.com/deste37/metric-diagnostics-agent):** Suite di due agenti AI locali costruiti con **Codex CLI** e skill personalizzate (`SKILL.md`) per certificare l'affidabilità dei dati e diagnosticare le variazioni delle metriche di business in modo riproducibile:
   - *Data Quality Audit (`analyze-data-quality`):* Ispezione in 8 step di schema, grana, nulli, duplicati esatti, coerenza aritmetica, *freshness* e rischi analitici con assegnazione di severità e raccomandazioni di test automatici.
   - *Root-Cause Diagnostics (`metric-diagnostics`):* Analisi YoY/MoM con scomposizione additiva per cliente, segmento e categoria prodotto, contributi assoluti/percentuali, separazione tra *mix shift* ed effetto interno e verifica del residuo.
@@ -58,6 +62,7 @@ Sto costruendo questo spazio su GitHub per condividere il mio percorso di appren
   <img src="https://img.shields.io/badge/RStudio-Intermedio-75AADB?style=flat&logo=rstudio&logoColor=white" alt="RStudio Intermedio">
   <img src="https://img.shields.io/badge/SQL-Intermedio-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL Intermedio">
   <img src="https://img.shields.io/badge/PostgreSQL-Intermedio-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL Intermedio">
+  <img src="https://img.shields.io/badge/SQLite-Intermedio-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite Intermedio">
 </p>
 
 #### Machine Learning, Artificial Intelligence & XAI
@@ -70,11 +75,12 @@ Sto costruendo questo spazio su GitHub per condividere il mio percorso di appren
   <img src="https://img.shields.io/badge/PCA-Riduzione%20Dimensionalit%C3%A0-informational?style=flat" alt="PCA">
 </p>
 
-#### Agentic AI & Analytics Automation
+#### Agentic AI, Streaming & Analytics Automation
 <p>
   <img src="https://img.shields.io/badge/Agentic%20AI-Workflow%20Design-orange?style=flat" alt="Agentic AI Workflow Design">
   <img src="https://img.shields.io/badge/Codex%20CLI-Custom%20Skills-black?style=flat" alt="Codex CLI Custom Skills">
   <img src="https://img.shields.io/badge/Data%20Quality-Automated%20Checks-blue?style=flat" alt="Data Quality Automated Checks">
+  <img src="https://img.shields.io/badge/Real--Time%20Analytics-Anomaly%20Detection-critical?style=flat" alt="Real-Time Analytics Anomaly Detection">
 </p>
 
 #### Match Analysis & Football Analytics Skills
@@ -99,6 +105,7 @@ Sto costruendo questo spazio su GitHub per condividere il mio percorso di appren
 #### Data Analysis & Visualization (BI Tools & Web App)
 <p>
   <img src="https://img.shields.io/badge/Streamlit-Web%20Apps-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit Web Apps">
+  <img src="https://img.shields.io/badge/Plotly-Interattivo-3F4F75?style=flat&logo=plotly&logoColor=white" alt="Plotly Interattivo">
   <img src="https://img.shields.io/badge/Excel-Avanzato-217346?style=flat&logo=microsoft-excel&logoColor=white" alt="Excel Avanzato">
   <img src="https://img.shields.io/badge/Grafana-Avanzato-F46800?style=flat&logo=grafana&logoColor=white" alt="Grafana Avanzato">
   <img src="https://img.shields.io/badge/PowerPoint-Avanzato-B7472A?style=flat&logo=microsoft-powerpoint&logoColor=white" alt="PowerPoint Avanzato">
